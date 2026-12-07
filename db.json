@@ -17,6 +17,48 @@
       "nome": "Passo livre",
       "duracaoMinutos": 5,
       "foco": "Volta à calma"
+    },
+    {
+      "id": 8,
+      "nome": "Aquecimento e trabalho ao passo",
+      "duracaoMinutos": 15,
+      "foco": "Aquecimento e equilíbrio"
+    },
+    {
+      "id": 9,
+      "nome": "Transições entre passo e trote",
+      "duracaoMinutos": 20,
+      "foco": "Obediência e controle do ritmo"
+    },
+    {
+      "id": 10,
+      "nome": "Círculos e mudanças de direção",
+      "duracaoMinutos": 25,
+      "foco": "Flexibilidade e direção"
+    },
+    {
+      "id": 11,
+      "nome": "Passagem por cavaletes",
+      "duracaoMinutos": 20,
+      "foco": "Coordenação e atenção"
+    },
+    {
+      "id": 12,
+      "nome": "Trabalho de flexão lateral",
+      "duracaoMinutos": 15,
+      "foco": "Flexibilidade e resposta às ajudas"
+    },
+    {
+      "id": 13,
+      "nome": "Galope controlado",
+      "duracaoMinutos": 20,
+      "foco": "Equilíbrio e manutenção do ritmo"
+    },
+    {
+      "id": 14,
+      "nome": "Desaquecimento e relaxamento",
+      "duracaoMinutos": 10,
+      "foco": "Recuperação após o treino"
     }
   ]
 }
