@@ -23,7 +23,7 @@ Dica: mantenha a estrutura dos dados simples (apenas objetos e arrays) e evite v
 
 ## **Consumindo a API fake**
 
-- A API pública está disponível em: `https://my-json-server.typicode.com/tarsisms/fake-api`
+- A API pública está disponível em: `https://my-json-server.typicode.com/feliphemp/api-fake-si`
+- Para gerar a API com base no repositório informado: `feliphemp/api-fake-si`
 - Os principais recursos são:
-  - `GET /properties` — lista os imóveis cadastrados
-  - `GET /users` — retorna os usuários de teste (apenas para fins de autenticação mockada)
+  - `GET /treinos` — retorna os treinos que serão apresentados na tela de treinos.

@@ -1,54 +1,22 @@
 {
- "properties" : [
+  "treinos": [
     {
-    "id": 1,
-    "price": 5225.0,
-    "rating": 5.0,
-    "availableDates": "10-31 Dec",
-    "location": "Harlingen, Netherlands",
-    "hostType": "Professional Host",
-    "imageUrl": "https://news.airbnb.com/wp-content/uploads/sites/4/2019/06/PJM020719Q202_Luxe_WanakaNZ_LivingRoom_0264-LightOn_R1.jpg?fit=3200%2C2133"
-  },
-  {
-    "id": 2,
-    "price": 1850.0,
-    "rating": 4.92,
-    "availableDates": "20-28 Jul",
-    "location": "Campos do Jordão, Brazil",
-    "hostType": "Superhost",
-    "imageUrl": "https://imgmd.net/images/v1/guia/1702545/pontos-turisticos-de-campos-do-jordao.jpg"
-  },
-  {
-    "id": 3,
-    "price": 980.0,
-    "rating": 4.75,
-    "availableDates": "05-15 Sep",
-    "location": "Lisbon, Portugal",
-    "hostType": "Professional Host",
-    "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/82990832.jpg?k=83c1b95f88126bb3f1d822c19654c1ff5e1b037c4d25042dbd82112e25331afb&o=&hp=1"
-  },
-  {
-    "id": 4,
-    "price": 3200.0,
-    "rating": 4.98,
-    "availableDates": "28 Dec - 05 Jan",
-    "location": "Florianópolis, Brazil",
-    "hostType": "Superhost",
-    "imageUrl": "https://rioandlearn.com/wp-content/uploads/2026/03/eduardo-zmievski-IhknpZPSKnw-unsplash-scaled.jpg"
-  }
- ], 
- "users" : [
-  {
-    "username": "joao@gmail.com",
-    "password": "123456",
-    "name": "João da Silva",
-    "imageUrl": "https://media.istockphoto.com/id/1682296067/photo/happy-studio-portrait-or-professional-man-real-estate-agent-or-asian-businessman-smile-for.jpg?s=612x612&w=0&k=20&c=9zbG2-9fl741fbTWw5fNgcEEe4ll-JegrGlQQ6m54rg="
-  }, 
+      "id": 1,
+      "nome": "Passo guiado",
+      "duracaoMinutos": 10,
+      "foco": "Aquecimento"
+    },
     {
-    "username": "maria@gmail.com",
-    "password": "123456",
-    "name": "Maria dos Santos",
-    "imageUrl": "https://media.istockphoto.com/id/1437816897/photo/business-woman-manager-or-human-resources-portrait-for-career-success-company-we-are-hiring.jpg?s=612x612&w=0&k=20&c=tyLvtzutRh22j9GqSGI33Z4HpIwv9vL_MZw_xOE19NQ="
-  }
-]
+      "id": 2,
+      "nome": "Círculos ao trote",
+      "duracaoMinutos": 15,
+      "foco": "Equilíbrio e ritmo"
+    },
+    {
+      "id": 3,
+      "nome": "Passo livre",
+      "duracaoMinutos": 5,
+      "foco": "Volta à calma"
+    }
+  ]
 }
